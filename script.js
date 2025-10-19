@@ -47,5 +47,23 @@
     });
   }
 
+  const ex7Button = document.getElementById('ex7_button');
+  const ex7Content = document.getElementById('ex7_content');
+  let timerInterval = null;
+  let counter = 0;
+
+  if (ex7Button && ex7Content) {
+    ex7Button.addEventListener('click', function() {
+      if (timerInterval === null) {
+        timerInterval = setInterval(function() {
+          counter++;
+          ex7Content.textContent = counter;
+        }, 1000);
+      } else {
+        clearInterval(timerInterval);
+        timerInterval = null;
+      }
+    });
+  }
   
 })();

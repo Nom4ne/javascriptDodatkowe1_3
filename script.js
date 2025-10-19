@@ -1,4 +1,8 @@
 (function () {
+
+
+
+  
   const ex4Button = document.getElementById('ex4_button');
   const colors = ['#FFB6C1', '#87CEEB', '#98FB98', '#FFE4B5', '#DDA0DD', '#F0E68C', '#FFD700', '#FFA07A'];
 
@@ -31,4 +35,17 @@
       }
     });
   }
+  const ex2Text = document.getElementById('ex2_text');
+  const ex2Content = document.getElementById('ex2_content');
+
+  if (ex2Text && ex2Content) {
+    ex2Content.textContent = 'Wpisano 0 znaków';
+
+    ex2Text.addEventListener('input', function() {
+      const charCount = ex2Text.value.length;
+      ex2Content.textContent = 'Wpisano ' + charCount + ' znaków';
+    });
+  }
+
+  
 })();
